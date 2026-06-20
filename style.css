@@ -1,0 +1,36 @@
+*{
+    margin:0px;
+    border:0px;
+    box-sizing: border-box;
+}
+.container{
+    background-color: blanchedalmond;
+    height:600px;
+    display: flex;
+  justify-content:center;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap:nowrap;
+
+}
+.box{
+  height:100px;
+  width:100px;
+  margin:5px;
+  cursor: pointer;
+  
+
+
+}
+.first{
+    background-color: blue;
+}
+.second{
+    background-color: blueviolet;
+}
+.third{
+    background-color: brown;
+}
+.fourth{
+    background-color: rgb(21, 232, 232);
+}
